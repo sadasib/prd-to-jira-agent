@@ -23,4 +23,4 @@ This tool acts as an AI "Scrum Master" or PM Assistant.
 - [ ] Implement a "feedback loop" where the agent asks the PM clarifying questions if the PRD is missing edge cases.
 
 ---
-*Built by [Sadasib] - Automating the PM lifecycle with AI Agents.*
+These are personal portfolio projects using synthetic data and public examples only. They are not affiliated with or representative of my employer.
